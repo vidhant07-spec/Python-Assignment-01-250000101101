@@ -1,0 +1,6 @@
+a = int("10")
+print(a + 5)        
+b = float("5.5")
+print(b + 2) 
+c = str(100)
+print("Score: " + c)

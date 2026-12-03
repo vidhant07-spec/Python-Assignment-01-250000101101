@@ -1,0 +1,5 @@
+num_str = input("Enter a number: ")
+num_int = int(num_str)
+print(num_int)
+print("Data type")
+print(type(num_int))
